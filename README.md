@@ -10,3 +10,7 @@ Implements a sklearn gradient-boosted regressor to predict a building's Heating 
 4. Model Architecture: Employed a `MultiOutputRegressor` wrapping `GradientBoostingRegressor` to predict both targets simultaneously.
 5. Hyperparameter Optimization: Used 5-Fold Cross-Validation via `GridSearchCV` to optimize estimators, learning rates, and tree depths.
 6. Evaluation: Assessed out-of-sample performance using Mean Squared Error (MSE) and analyzed prediction deviations with parity plots.
+
+### How to run 
+
+Open w/ Google Colab 
